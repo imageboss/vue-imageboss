@@ -1,6 +1,6 @@
 {
   "name": "@imageboss/vue",
-  "version": "0.0.1",
+  "version": "1.0.0",
   "description": "Vue 3 integration for ImageBoss - image resize, compress and CDN",
   "type": "module",
   "main": "dist/imageboss-vue.umd.js",
@@ -60,5 +60,8 @@
   },
   "engines": {
     "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
